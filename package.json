@@ -1,0 +1,22 @@
+{
+  "name": "template-api",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "build:local": "bash scripts/build_local.sh",
+    "deploy:local": "bash scripts/deploy_local.sh"
+  },
+  "devDependencies": {
+    "aws-cdk": "2.175.1",
+    "typescript": "~5.7.2",
+    "ts-node": "^10.9.2",
+    "@types/node": "^22.10.1"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.175.1",
+    "constructs": "^10.0.0",
+    "dotenv": "^16.4.7"
+  }
+}
